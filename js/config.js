@@ -1,2 +1,4 @@
-// Troque pelo endereço do seu backend, sem barra no final
-const API_URL='https://SEU-BACKEND.up.railway.app';
+// Endereço do backend, sem barra no final
+const API_URL='https://organizador-demandas-backend-production.up.railway.app';
+
+
